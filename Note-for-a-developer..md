@@ -26,7 +26,7 @@ unset PYTHONHOME
 And symlink python from the framework or brew.
 
 ```Shell
-cd .virtualenv/bin/wx4
+cd .virtualenv/wx4/bin
 mv python python.bak
 ln -s /usr/local/Cellar/python/3.7.6_1/bin/python3 python
 ```
@@ -34,6 +34,6 @@ ln -s /usr/local/Cellar/python/3.7.6_1/bin/python3 python
 Lastly, symlink python packages.
 
 ```Shell
-cd .virtualenv/bin/wx4
+cd .virtualenv/wx4
 ln -s /usr/local/lib/python3.7/site-packages/wx* lib/python3.7/site-packages
 ```
